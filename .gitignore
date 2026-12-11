@@ -1,0 +1,33 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw healthcare datasets
+data/raw/
+*.xlsx
+*.xls
+*.csv
+
+# Generated output
+output/
+data/processed/
+
+# Environment variables and secrets
+.env
+
+# IDE settings
+.vscode/
+
+
+# Keep output folder but ignore generated files
+!output/
+output/*
+!output/.gitkeep
